@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap de Estudos - SIGEN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .roadmap-card {
+            min-height: 250px;
+        }
+        .arrow-down {
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 30px solid #cbd5e1;
+        }
+        @media (min-width: 1024px) {
+            .roadmap-container {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 2rem;
+            }
+            .roadmap-card-wrapper {
+                position: relative;
+                width: calc(33.333% - 2rem);
+            }
+            .roadmap-card-wrapper:not(:last-child)::after {
+                content: '';
+                position: absolute;
+                top: 50%;
+                right: -2rem;
+                transform: translateY(-50%);
+                width: 2rem;
+                height: 2px;
+                background-color: #d1d5db;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body class="p-8 md:p-12">
+
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl md:text-5xl font-bold text-center text-gray-800 mb-4">Roadmap de Estudos do Projeto SIGEN</h1>
+        <p class="text-xl text-center text-gray-600 mb-12">Um guia de tecnologias e conceitos essenciais para o desenvolvimento do sistema.</p>
+
+        <div class="roadmap-container flex flex-col items-center lg:items-stretch lg:flex-row lg:flex-wrap lg:justify-center lg:gap-8">
+
+            <div data-module="1" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-indigo-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 1: Fundamentos Essenciais 🚀</h2>
+                    <p class="text-gray-500 mb-4">A base para qualquer desenvolvedor, independente da tecnologia.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">💡</span> Lógica de Programação e Estruturas de Dados</li>
+                        <li class="flex items-center"><span class="mr-2">🧩</span> Programação Orientada a Objetos (POO)</li>
+                        <li class="flex items-center"><span class="mr-2">📡</span> Protocolo HTTP e APIs REST</li>
+                        <li class="flex items-center"><span class="mr-2">🌳</span> Controle de Versão com Git</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+
+            <div data-module="2" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-emerald-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 2: Back-end com .NET 🖥️</h2>
+                    <p class="text-gray-500 mb-4">A espinha dorsal do sistema, construída com .NET.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">⚙️</span> Linguagem C#</li>
+                        <li class="flex items-center"><span class="mr-2">🌐</span> ASP.NET Core para APIs</li>
+                        <li class="flex items-center"><span class="mr-2">🔒</span> Autenticação e Autorização com JWT</li>
+                        <li class="flex items-center"><span class="mr-2">💾</span> Acesso a Dados com Entity Framework Core</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+
+            <div data-module="3" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-sky-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 3: Banco de Dados SQL Server 📊</h2>
+                    <p class="text-gray-500 mb-4">O armazenamento e organização de todos os dados do sistema.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">📜</span> Linguagem SQL (T-SQL)</li>
+                        <li class="flex items-center"><span class="mr-2">🔗</span> Modelagem de Dados Relacionais</li>
+                        <li class="flex items-center"><span class="mr-2">🏗️</span> Criação de Stored Procedures</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+
+            <div data-module="4" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-orange-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 4: Front-end com React e Next.js ✨</h2>
+                    <p class="text-gray-500 mb-4">A interface interativa para os usuários, construída com tecnologias modernas.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">🎨</span> Fundamentos Web (HTML, CSS, JS)</li>
+                        <li class="flex items-center"><span class="mr-2">⚛️</span> React (Componentes, Hooks, Estado)</li>
+                        <li class="flex items-center"><span class="mr-2">➡️</span> Next.js (Roteamento, Componentes)</li>
+                        <li class="flex items-center"><span class="mr-2">✍️</span> TypeScript (Tipagem Estática)</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+
+            <div data-module="5" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-fuchsia-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 5: Arquitetura e Boas Práticas 🏛️</h2>
+                    <p class="text-gray-500 mb-4">Princípios que garantem a manutenibilidade e qualidade do projeto.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">🧼</span> Clean Architecture</li>
+                        <li class="flex items-center"><span class="mr-2">📐</span> Princípios SOLID</li>
+                        <li class="flex items-center"><span class="mr-2">✅</span> Testes Automatizados (xUnit, Jest)</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+            
+            <div data-module="6" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-rose-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 6: DevOps e Ferramentas 🐳</h2>
+                    <p class="text-gray-500 mb-4">Processos para facilitar o desenvolvimento, a entrega e a operação.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">📦</span> Docker (Containerização)</li>
+                        <li class="flex items-center"><span class="mr-2">🚢</span> Orquestração com Docker Compose</li>
+                    </ul>
+                </div>
+                <div class="flex justify-center mt-4 lg:hidden">
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+
+            <div data-module="7" class="roadmap-card-wrapper w-full lg:w-1/3 mb-10 cursor-pointer">
+                <div class="roadmap-card bg-white rounded-xl shadow-lg p-6 border-t-8 border-purple-500 hover:shadow-xl transition-shadow duration-300">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-3">Módulo 7: Funcionalidades Avançadas 🌐</h2>
+                    <p class="text-gray-500 mb-4">Aprimoramentos importantes para a experiência de uso.</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2">📶</span> PWA com Suporte Offline (Service Workers, IndexedDB)</li>
+                        <li class="flex items-center"><span class="mr-2">📈</span> Dashboards e Visualização de Dados (Recharts, Chart.js)</li>
+                        <li class="flex items-center"><span class="mr-2">🗺️</span> Visualização de Dados Geográficos (Leaflet, Mapbox)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="details-section" class="mt-12 bg-gray-100 rounded-xl shadow-inner p-8 transition-all duration-500 ease-in-out transform scale-y-0 opacity-0 origin-top hidden">
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const moduleCards = document.querySelectorAll('.roadmap-card-wrapper');
+            const detailsSection = document.getElementById('details-section');
+
+            const moduleData = {
+                "1": [
+                    { topic: "Lógica de Programação", material: "Curso Completo de Lógica de Programação (YouTube)", link: "https://www.youtube.com/watch?v=BPi1YDiyGpM" },
+                    { topic: "Estruturas de Dados", material: "Estruturas de Dados - Introdução (YouTube)", link: "https://www.youtube.com/watch?v=OBxcEl5vfR8" },
+                    { topic: "POO (teoria)", material: "POO - explicação fácil (Guia rápido no YouTube)", link: "https://www.youtube.com/watch?v=gMxQ8vxH9Vk" },
+                    { topic: "POO (referência)", material: "Artigo da Wikipédia sobre Orientação a Objetos", link: "https://pt.wikipedia.org/wiki/Orienta%C3%A7%C3%A3o_a_objetos" }
+                ],
+                "2": [
+                    { topic: "Async/Await", material: "Async/Await no C# | Como melhorar a performance do seu código? (videoaula)", link: "https://youtu.be/_rvVFgRWSX4" },
+                    { topic: "JWT", material: "Estratégias de autenticação entre front-end e back-end com JWT (cookies storage) (videoaula)", link: "https://youtu.be/YcH2kxqK3nc" },
+                    { topic: "JWT (artigo)", material: "Implementação JWT em API .NET (C-Sharp Corner)", link: "https://www.c-sharpcorner.com/article/implement-jwt-in-net-core-api/" }
+                ],
+                "3": [
+                    { topic: "SQL", material: "SQL // Dicionário do Programador.", link: "https://youtu.be/kMznyI7r2Tc?si=YMK3-lPwdcjQECo0" },
+                    { topic: "SQL Server", material: "Curso Completo de SQL com SQL Server para Iniciantes do Básico ao Avançado.", link: "https://youtu.be/KOhd3R5kLks?si=Tfc8miqMMaomoy4u" },
+                ],
+                "4": [
+                    { topic: "React", material: "Curso de React para Completos Iniciantes [2024]", link: "https://youtu.be/2RWsLmu8yVc?si=GBUwh0yBBILTyBEq" },
+                    { topic: "React + Leaflet", material: "React Leaflet Tutorial for Beginners (YouTube)", link: "https://www.youtube.com/watch?v=jD6813wGdBA" },
+                    { topic: "TypeScript", material: "TypeScript // Dicionário do Programador.", link: "https://youtu.be/gmupEp468lY?si=VJDvaCs7kA8hA7kj" },
+                    { topic: "React/Next.js + TypeScript", material: "TypeScript for React/Next.js Developers (YouTube)", link: "https://www.youtube.com/watch?v=WlxcujsvcIY" },
+                    { topic: "React", material: "Se Você Passar Por Esses 5 Desafios, Você Aprendeu React JS", link: "https://youtu.be/aJR7f45dBNs?si=3DtqpUvT-F9WGNpZ" }
+                ],
+                "5": [
+                    { topic: "Clean Architecture", material: "Clean Architecture (Arquitetura Limpa) // Dicionário do Programador (YouTube)", link: "https://youtu.be/ow8UUjS5vzU" },
+                    { topic: "Princípios SOLID", material: "SOLID fica FÁCIL com Essas Ilustrações", link: "https://youtu.be/6SfrO3D4dHM?si=jd_SvZix9hiFTeXA" },
+                    { topic: "Princípios SOLID", material: "O que é SOLID: O guia completo", link: "https://medium.com/desenvolvendo-com-paixao/o-que-%C3%A9-solid-o-guia-completo-para-voc%C3%AA-entender-os-5-princ%C3%ADpios-da-poo-2b937b3fc530" },
+                    { topic: "xUnit", material: "TDD com xUnit em .NET Core | Introdução | Aula 01 (Youtube)", link: "https://youtu.be/NxTgE4rx9uk" },
+                    { topic: "Jest", material: "Como testar aplicações React usando Jest & Testing Library (YouTube)", link: "https://youtu.be/p1bjHvX-DqM" }
+                ],
+                "6": [
+                    { topic: "Docker", material: "Documentação oficial.", link: "https://docs.docker.com/get-started/" },
+                    { topic: "Docker", material: "APRENDA DOCKER DO ZERO | TUTORIAL COMPLETO COM DEPLOY.", link: "https://youtu.be/DdoncfOdru8?si=wPW6sXVPGB_VnXa6" },
+                    { topic: "DevOps", material: "DevOps // Dicionário do Programador.", link: "https://youtu.be/iwf6kcvxeD4?si=xgIEJMlJs833kubD" },
+                    { topic: "DevOps", material: "Criando um Workflow AUTOMATIZADO de CI com o Github Actions.", link: "https://youtu.be/F51HlrEeedw?si=VaEB3JqwUDhfYZX0" }
+                ],
+                "7": [
+                    { topic: "PWA com Next.js", material: "How to Create a PWA with Next.js in 10 Minutes (YouTube)", link: "https://www.youtube.com/watch?v=ARNN_zmrwcw" },
+                    { topic: "PWA com Next.js", material: "Guia oficial Next.js sobre PWAs", link: "https://nextjs.org/docs/app/guides/progressive-web-apps" },
+                    { topic: "PWA", material: "PWA (Progressive Web App) // Dicionário do Programador", link: "https://youtu.be/jPMFqS9SKWY" },
+                    { topic: "PWA", material: "Aplicativos Web Progressivos em 100 Segundos // Crie um PWA do Zero", link: "https://youtu.be/sFsRylCQblw" },
+                    { topic: "IndexedDB + Dexie.js", material: "Como usar IndexedDB com Dexie em Next.js (Webkul)", link: "https://webkul.com/blog/how-to-use-indexeddb-dexie-in-nextjs/" },
+                    { topic: "IndexedDB + Dexie.js", material: "Build Basic Next.js App com Dexie.js (tutorial blog)", link: "https://yuceefh.com/blog/build-basic-nextjs-app-indexeddb-dexiejs" },
+                    { topic: "Mapa de calor: Leaflet + Next.js", material: "Next JS + Leaflet Map Tutorial (YouTube)", link: "https://www.youtube.com/watch?v=Ody2U-fJ580" },
+                    { topic: "Mapa de calor", material: "Explorando o Poder do Leaflet: Crie Mapas Interativos com JavaScript!", link: "https://youtu.be/SctXG86xPw0" }
+                ]
+            };
+            
+            let currentModule = null;
+
+            moduleCards.forEach(card => {
+                card.addEventListener('click', (e) => {
+                    const moduleId = card.dataset.module;
+
+                    if (currentModule === moduleId) {
+                        detailsSection.classList.add('hidden');
+                        detailsSection.classList.add('scale-y-0', 'opacity-0');
+                        currentModule = null;
+                        return;
+                    }
+
+                    const details = moduleData[moduleId];
+                    const detailsHTML = `
+                        <h3 class="text-3xl font-bold text-gray-800 mb-6">Recursos para o Módulo ${moduleId}</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            ${details.map(item => `
+                                <div class="bg-white p-4 rounded-lg shadow-md">
+                                    <h4 class="text-lg font-semibold text-gray-700 mb-2">${item.topic}</h4>
+                                    ${item.link ? 
+                                        `<a href="${item.link}" target="_blank" class="text-indigo-600 hover:text-indigo-800 transition-colors duration-200">${item.material}</a>` :
+                                        `<p class="text-gray-500">${item.material}</p>`
+                                    }
+                                </div>
+                            `).join('')}
+                        </div>
+                    `;
+
+                    detailsSection.innerHTML = detailsHTML;
+                    detailsSection.classList.remove('hidden');
+                    detailsSection.classList.remove('scale-y-0', 'opacity-0');
+                    detailsSection.classList.add('scale-y-100', 'opacity-100');
+                    currentModule = moduleId;
+
+                    setTimeout(() => {
+                        detailsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 200);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
